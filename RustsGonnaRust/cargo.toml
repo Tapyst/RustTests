@@ -1,0 +1,25 @@
+[package]
+name = "rusts_gonna_rust"
+version = "0.2.0"
+edition = "2021"
+authors = ["Tapyst tapyst0@gmail.com"]
+description = "Test builds for beginning Rust"
+license = "MIT"
+
+[dependencies]
+
+[dev-dependencies]
+
+[profile.dev]
+opt-level = 0
+debug = true
+debug-assertions = true
+overflow-checks = true
+incremental = true
+
+[profile.release]
+opt-level = 3
+debug = false
+debug-assertions = false
+overflow-checks = true
+incremental = false
